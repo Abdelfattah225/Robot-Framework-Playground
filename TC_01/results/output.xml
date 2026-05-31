@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.10.12 on linux)" generated="2026-05-31T20:37:55.620036" rpa="false" schemaversion="5">
+<suite id="s1" name="TC 01" source="/home/abdo/Workspace/ITI/18-RFW/Robot Framework/TC_01.robot">
+<test id="s1-t1" name="TC_01" line="5">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-31T20:37:55.799369" level="INFO">Opening browser 'chrome' to base url 'https://www.google.com/'.</msg>
+<arg>https://www.google.com/</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-31T20:37:55.799159" elapsed="33.169513"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-05-31T20:38:28.968947" elapsed="0.021696"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-31T20:38:28.991492" level="INFO">Typing text 'Robot Framework Tutorial' into text field 'name:q'.</msg>
+<arg>name:q</arg>
+<arg>Robot Framework Tutorial</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-31T20:38:28.990988" elapsed="0.094725"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-31T20:38:39.086733" level="INFO">Slept 10 seconds.</msg>
+<arg>10s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-31T20:38:29.086052" elapsed="10.000858"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-05-31T20:38:39.087215" elapsed="0.063261"/>
+</kw>
+<status status="PASS" start="2026-05-31T20:37:55.798394" elapsed="43.352328"/>
+</test>
+<status status="PASS" start="2026-05-31T20:37:55.620759" elapsed="43.530344"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="TC 01" id="s1" pass="1" fail="0" skip="0">TC 01</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
