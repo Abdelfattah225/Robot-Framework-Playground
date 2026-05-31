@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.10.12 on linux)" generated="2026-05-31T21:44:33.969753" rpa="false" schemaversion="5">
+<suite id="s1" name="TC 02" source="/home/abdo/Workspace/ITI/18-RFW/Robot Framework/TC_02/TC_02.robot">
+<test id="s1-t1" name="TC_02" line="9">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-05-31T21:44:34.127757" level="INFO">Opening browser 'chrome' to base url 'file:///home/abdo/Workspace/ITI/18-RFW/Robot%20Framework/TC_02/loginPage.html'.</msg>
+<arg>${LOGIN_PAGE_PATH}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-05-31T21:44:34.127524" elapsed="0.378036"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-05-31T21:44:34.505839" elapsed="0.013210"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-31T21:44:34.519680" level="INFO">Typing text 'test@gmail.com' into text field 'id:email'.</msg>
+<arg>id:email</arg>
+<arg>${EMAIL}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-31T21:44:34.519291" elapsed="0.067718"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-05-31T21:44:34.587734" level="INFO">Typing text '123456' into text field 'id:password'.</msg>
+<arg>id:password</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-31T21:44:34.587341" elapsed="0.048121"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-05-31T21:44:34.636069" level="INFO">Clicking button 'id:loginBtn'.</msg>
+<arg>id:loginBtn</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-05-31T21:44:34.635783" elapsed="0.054847"/>
+</kw>
+<kw name="Page Should Contain" owner="SeleniumLibrary">
+<msg time="2026-05-31T21:44:34.702361" level="INFO">Current page contains text 'Welcome, Abdelfattah'.</msg>
+<arg>Welcome, Abdelfattah</arg>
+<doc>Verifies that current page contains ``text``.</doc>
+<status status="PASS" start="2026-05-31T21:44:34.690873" elapsed="0.011598"/>
+</kw>
+<kw name="Log To Console" owner="BuiltIn">
+<arg>Login successful!</arg>
+<doc>Logs the given message to the console.</doc>
+<status status="PASS" start="2026-05-31T21:44:34.702679" elapsed="0.000324"/>
+</kw>
+<kw name="Sleep" owner="BuiltIn">
+<msg time="2026-05-31T21:44:39.703548" level="INFO">Slept 5 seconds.</msg>
+<arg>5s</arg>
+<doc>Pauses the test executed for the given time.</doc>
+<status status="PASS" start="2026-05-31T21:44:34.703134" elapsed="5.000545"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-05-31T21:44:39.703896" elapsed="0.058930"/>
+</kw>
+<status status="PASS" start="2026-05-31T21:44:34.126798" elapsed="5.636284"/>
+</test>
+<status status="PASS" start="2026-05-31T21:44:33.970775" elapsed="5.792679"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="TC 02" id="s1" pass="1" fail="0" skip="0">TC 02</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
